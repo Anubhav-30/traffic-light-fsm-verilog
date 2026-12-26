@@ -67,13 +67,13 @@ S3 = 11
 ![FSM Architecture](architecture.png)
 
 
-⏱️ Timing Mechanism
+## ⏱️ Timing Mechanism
 A counter is used to introduce delay:
 - State changes only when "count == 4"
 - Ensures stable and timed transitions
 
 
-💻 Files Included
+## 💻 Files Included
 - "traffic_light_fsm.v" → FSM design
 - "traffic_light_tb.v" → Testbench
 - "traffic.vcd" → Waveform output
@@ -82,7 +82,7 @@ A counter is used to introduce delay:
 - "architecture.png" → Architecture diagram
 
 
-▶️ How to Run
+## ▶️ How to Run
 Using Icarus Verilog:
 
 iverilog -o traffic traffic_light_fsm.v traffic_light_tb.v
