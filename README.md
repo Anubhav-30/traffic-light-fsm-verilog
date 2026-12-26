@@ -98,21 +98,21 @@ gtkwave traffic.vcd
 ### GTKWave Output
 ![GTKWave Output](traffic_gtk.png)
 
-🔍 Waveform Explanation
+## 🔍 Waveform Explanation
 - The FSM starts in S0 (Highway Green, Side Red)
 - It transitions sequentially: S0 → S1 → S2 → S3
 - Each transition occurs after a delay controlled by the counter
 - Outputs change correctly according to each state
 
 
-🎯 Key Features
+## 🎯 Key Features
 - Moore FSM design
 - Clean modular structure
 - Counter-based timing
 - Easy to understand and extend
 
 
-🧪 Testbench
+## 🧪 Testbench
 The testbench:
 - Generates clock signal
 - Applies reset
@@ -120,7 +120,7 @@ The testbench:
 - Dumps waveform for GTKWave analysis
 
 
-📚 Learning Outcomes
+## 📚 Learning Outcomes
 - FSM design and implementation
 - State vs output understanding
 - Hardware realization using flip-flops and logic gates
