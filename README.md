@@ -9,11 +9,13 @@
 [![Simulation](https://img.shields.io/badge/Tool-GTKWave-orange)](https://gtkwave.sourceforge.net/)  
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
 
-
 📌 Overview
 This project implements a Traffic Light Controller using a Finite State Machine (FSM) in Verilog.
 It controls signals for a highway and a side road using a timed sequence of states.
 
+## 🚀 Live Interactive 3D Simulation & Demo
+Explore the interactive 3D hardware rig and real-time FPGA pipeline simulator directly in your browser:
+👉 **[View Live 3D Simulation](https://gregarious-starlight-466e79.netlify.app/)**
 
 🧠 Concept
 A Finite State Machine (FSM) is a sequential system that:
