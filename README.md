@@ -2,14 +2,14 @@
 <p align="center">
 
 
-**Author: Anubhav**  
+##**Author: Anubhav**  
 
 [![Language](https://img.shields.io/badge/Language-Verilog-blue)](https://www.verilog.com/)  
 [![Status](https://img.shields.io/badge/Status-Completed-success)](https://github.com/)  
 [![Simulation](https://img.shields.io/badge/Tool-GTKWave-orange)](https://gtkwave.sourceforge.net/)  
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)  
 
-📌 Overview
+##📌 Overview
 This project implements a Traffic Light Controller using a Finite State Machine (FSM) in Verilog.
 It controls signals for a highway and a side road using a timed sequence of states.
 
