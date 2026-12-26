@@ -17,7 +17,8 @@ It controls signals for a highway and a side road using a timed sequence of stat
 Explore the interactive 3D hardware rig and real-time FPGA pipeline simulator directly in your browser:
 👉 **[View Live 3D Simulation](https://peppy-fudge-1dca97.netlify.app/)**
 
-🧠 Concept
+
+## 🧠 Concept
 A Finite State Machine (FSM) is a sequential system that:
 - Transitions between predefined states
 - Produces outputs based on the current state
